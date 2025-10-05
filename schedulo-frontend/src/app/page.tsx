@@ -130,30 +130,6 @@ const HomePage = () => {
             </div>
           </section>
 
-          {/* Footer */}
-          <footer className="text-center text-base text-gray-600 py-4 flex-shrink-0">
-            <p>
-              © 2025 Schedulo.{" "}
-              <a
-                href="https://github.com/mukundsolanki/Schedulo/blob/main/LICENSE"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
-              >
-                MIT Licensed
-              </a>
-              . Contribute on{" "}
-              <a
-                href="https://github.com/mukundsolanki/Schedulo"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-blue-600 hover:underline"
-              >
-                Github
-              </a>
-              .
-            </p>
-          </footer>
         </div>
       </div>
     </div>
